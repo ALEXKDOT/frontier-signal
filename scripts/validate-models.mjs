@@ -34,7 +34,7 @@ export function validateModels(catalog, today=new Date().toISOString().slice(0,1
     need(typeof model.releaseNote==='string'&&model.releaseNote.trim(),`${label}: missing release date needs an explicit explanation`);
     need(!model.releaseSourceUrl&&!model.releaseKind,`${label}: undated model has misleading release metadata`);
    }
-   if(model.retirementAt){need(isDate(model.retirementAt),`${label}: invalid retirement date`);need(model.retirementAt>catalog.checkedAt||model.status==='retired',`${label}: retired model still offered`);}
+   if(model.retirementAt){need(isDate(model.retirementAt),`${label}: invalid retirement date`);need(model.retirementAt>=catalog.checkedAt||model.status==='retired',`${label}: retired model still offered`);}
   }
   for(const role of ['capable','everyday'])need(company.models?.some(model=>model.id===company.featured?.[role]&&!['retired','announced','unconfirmed'].includes(model.status)),`${company.id}: featured ${role} model must be offered`);
  }

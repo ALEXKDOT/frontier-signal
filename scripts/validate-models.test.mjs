@@ -23,6 +23,14 @@ test('freshness cannot advance without evidence and expired models must be retir
  const data=copy();data.checkedAt=dayAfter(original.checkedAt);data.companies[0].models[0].checkedAt=dayAfter(data.checkedAt);data.companies[0].models[1].retirementAt=original.checkedAt;
  const errors=validateModels(data,original.checkedAt);assert.ok(errors.some(e=>e.includes('completed source-check')));assert.ok(errors.some(e=>e.includes('invalid source-check')));assert.ok(errors.some(e=>e.includes('still offered')));assert.ok(errors.some(e=>e.includes('matching history')));
 });
+test('a date-only retirement remains pending on its announced day but cannot remain offered afterward',()=>{
+ const data=copy(),model=data.companies[0].models.find(m=>!Object.values(data.companies[0].featured).includes(m.id)&&m.status==='available');
+ model.status='retiring';model.retirementAt=data.checkedAt;
+ assert.deepEqual(validateModels(data),[]);
+ model.retirementAt=new Date(Date.parse(data.checkedAt+'T00:00:00Z')-86400000).toISOString().slice(0,10);
+ assert.ok(validateModels(data).some(e=>e.includes('still offered')));
+ model.status='retired';assert.deepEqual(validateModels(data),[]);
+});
 test('release dates require a real calendar date, supporting source, and availability context',()=>{
  const data=copy();const model=data.companies[0].models[0];
  model.releasedAt='2026-02-30';delete model.releaseSourceUrl;delete model.releaseKind;

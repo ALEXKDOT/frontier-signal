@@ -185,6 +185,7 @@ async function run() {
   const local = suppliedUrl ? null : await staticServer();
   const baseUrl = new URL(suppliedUrl || local.baseUrl).href;
  const signals = JSON.parse(await readFile(join(DIST, 'data', 'signals.json'), 'utf8'));
+ const catalog = JSON.parse(await readFile(join(DIST, 'data', 'models.json'), 'utf8'));
  const expectedEventIds = signals.events.map(event => event.id);
  const expectedReportWeeks = new Set(signals.events.map(event =>
    Math.floor((Date.parse(`${event.reportedAt}T00:00:00Z`) + 3 * 86400000) / (7 * 86400000))
@@ -529,6 +530,25 @@ async function run() {
       };
     })()`);
     check(incidentFilter.total > 0 && incidentFilter.rows > 0 && incidentFilter.onlyIncidents && incidentFilter.pressed === 'true', 'Incident type filter returns only incident records', `${incidentFilter.rows} visible of ${incidentFilter.total}`);
+
+    for (const viewport of [VIEWPORTS[0], VIEWPORTS.at(-1)]) {
+      await setViewport(viewport);
+      await navigate(new URL('?view=catalog&ui-smoke=catalog', baseUrl).href);
+      for (const company of catalog.companies) {
+        const expected = company.models.filter(model => !['retired', 'announced'].includes(model.status));
+        await evaluate(`document.querySelector('[data-company="${company.id}"]').click()`);
+        const shown = await evaluate(`({count:document.querySelectorAll('.model-card').length,overflow:document.documentElement.scrollWidth > innerWidth + 1})`);
+        check(shown.count === expected.length && !shown.overflow, `${viewport.width}px ${company.name} catalog renders all current entries without page overflow`, `${shown.count} of ${expected.length}`);
+      }
+      await evaluate(`{
+        const input = document.querySelector('#model-search');
+        input.value = 'no-model-matches-this-ui-check';
+        input.dispatchEvent(new Event('input', {bubbles:true}));
+      }`);
+      check(await evaluate(`!!document.querySelector('#catalog-results .empty-state') && document.querySelectorAll('.model-card').length === 0`), `${viewport.width}px catalog search has a usable empty state`);
+      await evaluate(`document.querySelector('[data-action="reset-model-filters"]').click()`);
+      check(await evaluate(`document.querySelector('#model-search').value === '' && document.querySelectorAll('.model-card').length > 0`), `${viewport.width}px clearing catalog filters restores models`);
+    }
 
     await setViewport(VIEWPORTS.at(-1));
     await navigate(new URL('?view=briefing&ui-smoke=mobile-interactions', baseUrl).href);
