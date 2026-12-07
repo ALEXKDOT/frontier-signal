@@ -279,6 +279,10 @@ async function run() {
         caseButtonHeight: document.querySelector('.control-case-picker button')?.getBoundingClientRect().height || 0
       })`);
       check(rendered.view === 'briefing' && rendered.heading.length > 10, `${viewport.width}px briefing renders`);
+      const renderedFeatures = await evaluate(`[...document.querySelectorAll('#week .update-preview [data-event]')].map(button => button.dataset.event).sort()`);
+      const expectedFeatures = signals.events.filter(event => event.featured === true).map(event => event.id).sort();
+      check(JSON.stringify(renderedFeatures) === JSON.stringify(expectedFeatures), `${viewport.width}px briefing renders every selected development`, `${renderedFeatures.length} of ${expectedFeatures.length}`);
+
       check(rendered.overflow <= 1, `${viewport.width}px briefing has no horizontal page overflow`, `${rendered.overflow}px excess`);
       check(rendered.primaryButtonHeight >= 44, `${viewport.width}px primary action is at least 44px tall`, `${rendered.primaryButtonHeight}px`);
       check(rendered.caseButtonHeight >= 44, `${viewport.width}px case selector is at least 44px tall`, `${rendered.caseButtonHeight}px`);
