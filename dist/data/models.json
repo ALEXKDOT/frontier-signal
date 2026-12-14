@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-14",
   "scope": "Named generative models plus related speech, media, retrieval, perception and moderation offerings in official provider catalogs. Earlier available versions are retained; snapshots, aliases, quantizations and equivalent packaging are grouped. Older open-model size families may share a card and initial family release date. Access varies by provider and region. Uncertain availability is identified explicitly and retained in the directory pending clarification.",
   "companies": [
     {
@@ -8,13 +8,25 @@
       "name": "OpenAI",
       "family": "GPT",
       "catalogUrl": "https://developers.openai.com/api/docs/models/all",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-14",
       "note": "API models, distinct ChatGPT variants and downloadable weights. Earlier supported versions remain listed. Snapshots, aliases and task configurations are grouped with base models. Healthcare configurations for GPT-6.2 Astra/Sol, GPT-6 Astra and GPT-6.1 Sol add clinical instructions and medical-source search; Astra for Law is similarly grouped. Four earlier audio entries retain unresolved official availability conflicts.",
       "featured": {
-        "capable": "gpt-6-2-astra",
+        "capable": "gpt-6-3-astra",
         "everyday": "gpt-6-2-sol"
       },
       "models": [
+        {
+          "id": "gpt-6-3-astra",
+          "name": "GPT-6.3 Astra",
+          "purpose": "OpenAI’s flagship for sustained coding, visual design and research. Supports direct audio input, tool-assisted video analysis and persistent reasoning in the Responses API. A Healthcare configuration adds clinical evidence search and synthesis for eligible customers.",
+          "group": "Reasoning & productivity",
+          "status": "available",
+          "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2026-12-11",
+          "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
+          "releaseKind": "API release"
+        },
         {
           "id": "gpt-6-astra",
           "name": "GPT-6 Astra",
@@ -22,7 +34,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-03",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -34,7 +46,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-29",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -46,7 +58,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-22",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -54,11 +66,11 @@
         {
           "id": "gpt-6-luna",
           "name": "GPT-6 Luna",
-          "purpose": "Efficient September API, Codex and Work model for routine delegated tasks. The October ChatGPT variant is listed separately.",
+          "purpose": "Efficient September API, Codex and Work model for routine delegated tasks. A Healthcare configuration supports clinical evidence search and synthesis for eligible API customers. The October ChatGPT variant is listed separately.",
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-22",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -70,7 +82,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://help.openai.com/en/articles/9624314-model-release-notes",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-07-09",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -82,7 +94,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://help.openai.com/en/articles/9624314-model-release-notes",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-07-09",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -94,7 +106,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-07-09",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -106,7 +118,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-04-24",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -118,7 +130,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-04-24",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -130,7 +142,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-03-05",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -142,7 +154,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-03-05",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -154,7 +166,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-03-17",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -166,7 +178,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-12-11",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -178,7 +190,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-12-11",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -186,11 +198,11 @@
         {
           "id": "gpt-5",
           "name": "GPT-5",
-          "purpose": "Reasoning model with configurable thinking effort for coding and agent tasks. Remains available during its announced retirement period for applications completing migration.",
+          "purpose": "Earlier reasoning model with configurable thinking effort for coding and agent tasks. Its standard API shut down on December 11, 2026.",
           "group": "Reasoning & productivity",
-          "status": "retiring",
-          "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "status": "retired",
+          "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2026-12-11",
           "releasedAt": "2025-08-07",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -201,9 +213,9 @@
           "name": "GPT-5 Mini",
           "purpose": "Smaller reasoning model for cost-sensitive, high-volume processing. Intended for well-specified tasks where latency and throughput take priority over maximum capability.",
           "group": "Reasoning & productivity",
-          "status": "retiring",
-          "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "status": "retired",
+          "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5-mini",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2026-12-11",
           "releasedAt": "2025-08-07",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -214,9 +226,9 @@
           "name": "GPT-5 Nano",
           "purpose": "The smallest GPT-5 variant, optimized for inexpensive, rapid processing. Appropriate for narrowly scoped tasks such as classification and extraction within larger workflows.",
           "group": "Reasoning & productivity",
-          "status": "retiring",
-          "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "status": "retired",
+          "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5-nano",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2026-12-11",
           "releasedAt": "2025-08-07",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -225,11 +237,11 @@
         {
           "id": "gpt-5-pro",
           "name": "GPT-5 Pro",
-          "purpose": "Higher-compute GPT-5 variant for difficult reasoning problems. Prioritizes consistency and analytical depth over speed, with retirement already scheduled.",
+          "purpose": "Earlier higher-compute GPT-5 variant for demanding analytical problems. Its standard API shut down on December 11, 2026.",
           "group": "Reasoning & productivity",
-          "status": "retiring",
-          "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "status": "retired",
+          "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5-pro",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2026-12-11",
           "releasedAt": "2025-10-06",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -240,9 +252,9 @@
           "name": "o3-pro",
           "purpose": "Extended-compute version of o3 for hard analytical problems. Designed to improve reasoning consistency when additional latency and computational cost are acceptable.",
           "group": "Reasoning & productivity",
-          "status": "retiring",
-          "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "status": "retired",
+          "sourceUrl": "https://developers.openai.com/api/docs/models/o3-pro",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2026-12-11",
           "releasedAt": "2025-06-10",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -253,9 +265,9 @@
           "name": "o3",
           "purpose": "Reasoning model for mathematical, scientific, and coding tasks. Can combine visual interpretation with tool use; newer GPT models now occupy the flagship role.",
           "group": "Reasoning & productivity",
-          "status": "retiring",
-          "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "status": "retired",
+          "sourceUrl": "https://developers.openai.com/api/docs/models/o3",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2026-12-11",
           "releasedAt": "2025-04-16",
           "releaseSourceUrl": "https://openai.com/index/introducing-o3-and-o4-mini/",
@@ -268,7 +280,7 @@
           "group": "Reasoning & productivity",
           "status": "retiring",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-04-14",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release",
@@ -281,7 +293,7 @@
           "group": "Reasoning & productivity",
           "status": "retiring",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-04-14",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release",
@@ -294,7 +306,7 @@
           "group": "Reasoning & productivity",
           "status": "retiring",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-05-13",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release",
@@ -307,7 +319,7 @@
           "group": "Reasoning & productivity",
           "status": "retiring",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-07-18",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release",
@@ -320,7 +332,7 @@
           "group": "Images",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-08",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -332,7 +344,7 @@
           "group": "Images",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-08",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -344,7 +356,7 @@
           "group": "Images",
           "status": "retiring",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-04-21",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release",
@@ -357,7 +369,7 @@
           "group": "Voice and audio",
           "status": "retiring",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-10",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release",
@@ -370,7 +382,7 @@
           "group": "Voice and audio",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-07-06",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -382,7 +394,7 @@
           "group": "Voice and audio",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-07-06",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -394,7 +406,7 @@
           "group": "Voice and audio",
           "status": "retiring",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-05-07",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release",
@@ -407,7 +419,7 @@
           "group": "Voice and audio",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-05-07",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -419,7 +431,7 @@
           "group": "Voice and audio",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-07-28",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -431,7 +443,7 @@
           "group": "Voice and audio",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-05-07",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -443,7 +455,7 @@
           "group": "Voice and audio",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-02-23",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -455,7 +467,7 @@
           "group": "Voice and audio",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-02-23",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -467,7 +479,7 @@
           "group": "Voice and audio",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-07-28",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -479,7 +491,7 @@
           "group": "Voice and audio",
           "status": "retiring",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2027-02-26",
           "releasedAt": "2025-03-20",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -492,7 +504,7 @@
           "group": "Voice and audio",
           "status": "retiring",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2027-02-26",
           "releasedAt": "2025-03-20",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -505,7 +517,7 @@
           "group": "Voice and audio",
           "status": "retiring",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2027-02-26",
           "releaseNote": "Exact launch date not yet verified against a primary release reference."
         },
@@ -516,7 +528,7 @@
           "group": "Voice and audio",
           "status": "retiring",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2027-02-26",
           "releasedAt": "2023-03-01",
           "releaseSourceUrl": "https://openai.com/index/introducing-chatgpt-and-whisper-apis/",
@@ -529,7 +541,7 @@
           "group": "Voice and audio",
           "status": "retiring",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2027-01-06",
           "releasedAt": "2025-03-20",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -542,7 +554,7 @@
           "group": "Specialized",
           "status": "restricted",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-08-07",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -554,7 +566,7 @@
           "group": "Specialized",
           "status": "restricted",
           "sourceUrl": "https://help.openai.com/en/articles/20001193-gpt-rosalind-for-life-sciences-research",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-06-03",
           "releaseSourceUrl": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
           "releaseKind": "Restricted research preview"
@@ -566,7 +578,7 @@
           "group": "Specialized",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-01-25",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -578,7 +590,7 @@
           "group": "Specialized",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-01-25",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -590,7 +602,7 @@
           "group": "Specialized",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2022-12-15",
           "releaseSourceUrl": "https://openai.com/index/new-and-improved-embedding-model/",
           "releaseKind": "API release"
@@ -602,7 +614,7 @@
           "group": "Specialized",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-09-26",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -614,7 +626,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-08-05",
           "releaseSourceUrl": "https://openai.com/index/introducing-gpt-oss/",
           "releaseKind": "Open weights"
@@ -626,7 +638,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://developers.openai.com/api/docs/models/all",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-08-05",
           "releaseSourceUrl": "https://openai.com/index/introducing-gpt-oss/",
           "releaseKind": "Open weights"
@@ -638,7 +650,7 @@
           "group": "Reasoning & productivity",
           "status": "retiring",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2027-04-01",
           "releasedAt": "2026-02-24",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -651,7 +663,7 @@
           "group": "Reasoning & productivity",
           "status": "retiring",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2027-04-01",
           "releasedAt": "2026-03-17",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -664,7 +676,7 @@
           "group": "Reasoning & productivity",
           "status": "retiring",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2027-04-01",
           "releasedAt": "2025-11-13",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -677,7 +689,7 @@
           "group": "Voice and audio",
           "status": "retiring",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2027-01-06",
           "releasedAt": "2023-11-06",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -690,7 +702,7 @@
           "group": "Voice and audio",
           "status": "retiring",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2027-01-06",
           "releasedAt": "2023-11-06",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -703,7 +715,7 @@
           "group": "Voice and audio",
           "status": "retiring",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2027-01-20",
           "releasedAt": "2025-08-28",
           "releaseSourceUrl": "https://openai.com/index/introducing-gpt-realtime/",
@@ -716,7 +728,7 @@
           "group": "Voice and audio",
           "status": "retiring",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2027-01-20",
           "releaseNote": "Exact launch date not yet verified against a primary release reference."
         },
@@ -727,7 +739,7 @@
           "group": "Voice and audio",
           "status": "unconfirmed",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-10-17",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API preview"
@@ -739,7 +751,7 @@
           "group": "Voice and audio",
           "status": "unconfirmed",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-10-01",
           "releaseSourceUrl": "https://openai.com/index/introducing-the-realtime-api/",
           "releaseKind": "API preview"
@@ -751,7 +763,7 @@
           "group": "Voice and audio",
           "status": "retiring",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2027-01-20",
           "releasedAt": "2025-10-06",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -764,7 +776,7 @@
           "group": "Voice and audio",
           "status": "retiring",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2027-01-20",
           "releasedAt": "2025-10-06",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -777,7 +789,7 @@
           "group": "Voice and audio",
           "status": "unconfirmed",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-12-17",
           "releaseSourceUrl": "https://openai.com/index/o1-and-new-tools-for-developers/",
           "releaseKind": "API release"
@@ -789,7 +801,7 @@
           "group": "Voice and audio",
           "status": "unconfirmed",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-12-17",
           "releaseSourceUrl": "https://openai.com/index/o1-and-new-tools-for-developers/",
           "releaseKind": "API release"
@@ -801,7 +813,7 @@
           "group": "Images",
           "status": "retired",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2026-12-01",
           "releasedAt": "2025-10-06",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -814,7 +826,7 @@
           "group": "Images",
           "status": "retired",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2026-12-01",
           "releasedAt": "2025-12-16",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -827,7 +839,7 @@
           "group": "Reasoning & productivity",
           "status": "retired",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2026-10-23",
           "releasedAt": "2023-03-01",
           "releaseSourceUrl": "https://openai.com/index/introducing-chatgpt-and-whisper-apis/",
@@ -836,11 +848,11 @@
         {
           "id": "gpt-4",
           "name": "GPT-4",
-          "purpose": "Legacy language model for text analysis and generation. Remains relevant to existing integrations, but is approaching its scheduled API retirement.",
+          "purpose": "Retired legacy language model for text analysis and generation. Preserved here as a historical catalog entry.",
           "group": "Reasoning & productivity",
           "status": "retired",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2026-10-23",
           "releasedAt": "2023-03-14",
           "releaseSourceUrl": "https://openai.com/index/gpt-4-research/",
@@ -853,7 +865,7 @@
           "group": "Reasoning & productivity",
           "status": "retired",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2026-10-23",
           "releasedAt": "2024-04-09",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -866,7 +878,7 @@
           "group": "Reasoning & productivity",
           "status": "retired",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2026-10-23",
           "releasedAt": "2025-04-14",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -875,11 +887,11 @@
         {
           "id": "gpt-image-1",
           "name": "GPT-Image-1",
-          "purpose": "First GPT-Image generation for image creation and editing. Maintained for existing integrations while later releases provide the current visual-generation capabilities.",
+          "purpose": "Retired first GPT-Image generation for image creation and editing. Later image models provide the current hosted offerings.",
           "group": "Images",
           "status": "retired",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2026-10-23",
           "releasedAt": "2025-04-23",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -888,11 +900,11 @@
         {
           "id": "o1",
           "name": "o1",
-          "purpose": "Earlier reasoning model designed to spend additional computation before responding. Supports difficult analytical tasks but is being retired in favor of later model generations.",
+          "purpose": "Retired early reasoning model that used additional computation before responding, intended for mathematical, scientific and analytical work.",
           "group": "Reasoning & productivity",
           "status": "retired",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2026-10-23",
           "releasedAt": "2024-12-17",
           "releaseSourceUrl": "https://openai.com/index/o1-and-new-tools-for-developers/",
@@ -905,7 +917,7 @@
           "group": "Reasoning & productivity",
           "status": "retired",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2026-10-23",
           "releasedAt": "2025-03-19",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -918,7 +930,7 @@
           "group": "Reasoning & productivity",
           "status": "retired",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2026-10-23",
           "releasedAt": "2025-01-31",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
@@ -931,7 +943,7 @@
           "group": "Reasoning & productivity",
           "status": "retired",
           "sourceUrl": "https://developers.openai.com/api/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2026-10-23",
           "releasedAt": "2025-04-16",
           "releaseSourceUrl": "https://openai.com/index/introducing-o3-and-o4-mini/",
@@ -944,7 +956,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/chat-latest",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releaseNote": "Rolling alias for the current ChatGPT Instant model; there is no fixed underlying model release date."
         },
         {
@@ -954,7 +966,7 @@
           "group": "Reasoning & productivity",
           "status": "product-access",
           "sourceUrl": "https://openai.com/index/gpt-6-for-everyone/",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-10-07",
           "releaseSourceUrl": "https://openai.com/index/gpt-6-for-everyone/",
           "releaseKind": "ChatGPT rollout"
@@ -966,7 +978,7 @@
           "group": "Reasoning & productivity",
           "status": "product-access",
           "sourceUrl": "https://openai.com/index/gpt-6-for-everyone/",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-10-08",
           "releaseSourceUrl": "https://openai.com/index/gpt-6-for-everyone/",
           "releaseKind": "ChatGPT rollout"
@@ -974,11 +986,11 @@
         {
           "id": "gpt-6-1-terra",
           "name": "GPT-6.1 Terra",
-          "purpose": "Efficient visual analysis, computer use and document work at lower cost than Sol. Available through the API, Work and Codex; Astra and Sol remain better suited to the most demanding software tasks.",
+          "purpose": "Efficient visual analysis, computer use and document work at lower cost than Sol. Available through the API, Work and Codex; a Healthcare configuration now supports clinical evidence search and synthesis for eligible API customers.",
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://openai.com/index/introducing-gpt-6-1-terra/",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-10-26",
           "releaseSourceUrl": "https://openai.com/index/introducing-gpt-6-1-terra/",
           "releaseKind": "API, Work & Codex release"
@@ -990,7 +1002,7 @@
           "group": "Specialized",
           "status": "restricted",
           "sourceUrl": "https://help.openai.com/en/articles/9624314-model-release-notes",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-10-30",
           "releaseSourceUrl": "https://help.openai.com/en/articles/9624314-model-release-notes",
           "releaseKind": "Restricted Research rollout"
@@ -1002,7 +1014,7 @@
           "group": "Specialized",
           "status": "restricted",
           "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-6-cyber",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-11-05",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -1014,7 +1026,7 @@
           "group": "Specialized",
           "status": "restricted",
           "sourceUrl": "https://help.openai.com/en/articles/20001258-openai-daybreak-trusted-access-for-cyber-overview",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releaseNote": "Existing restricted API access verified; the original preview launch date remains unverified.",
           "retirementAt": "2027-02-01"
         },
@@ -1025,7 +1037,7 @@
           "group": "Images",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-11-04",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -1037,7 +1049,7 @@
           "group": "Images",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-11-04",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -1045,11 +1057,11 @@
         {
           "id": "gpt-6-2-astra",
           "name": "GPT-6.2 Astra",
-          "purpose": "OpenAI’s frontier model for sustained software engineering, research and document work. Combines a million-token context, computer use and tool-based workflows, including delegation to other agents. A Healthcare configuration adds clinical evidence search and synthesis.",
+          "purpose": "Earlier Astra model retained for sustained software engineering, research and document work. Combines a million-token context, computer use and delegation to other agents. A Healthcare configuration supports clinical evidence search and synthesis.",
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-11-17",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API, Work & Codex release"
@@ -1061,7 +1073,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-11-17",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API, Work & Codex release"
@@ -1073,7 +1085,7 @@
           "group": "Voice and audio",
           "status": "available",
           "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-live-1.1",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-11-19",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "API release"
@@ -1085,7 +1097,7 @@
           "group": "Moderation",
           "status": "restricted",
           "sourceUrl": "https://developers.openai.com/api/docs/guides/csam-classifier",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-11-16",
           "releaseSourceUrl": "https://developers.openai.com/api/docs/changelog",
           "releaseKind": "Restricted API release"
@@ -1097,7 +1109,7 @@
       "name": "Anthropic",
       "family": "Claude",
       "catalogUrl": "https://platform.claude.com/docs/en/models/overview",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-14",
       "note": "Public Claude models, restricted research releases and documented partner-hosted offerings. Earlier versions remain listed while available. Platform-specific access restrictions and retirement schedules are identified on each card; aliases and snapshots are grouped.",
       "featured": {
         "capable": "claude-fable-5-2",
@@ -1111,7 +1123,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://platform.claude.com/docs/en/models/overview",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-01",
           "releaseSourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
           "releaseKind": "API release"
@@ -1123,7 +1135,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://platform.claude.com/docs/en/models/overview",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-22",
           "releaseSourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
           "releaseKind": "API release"
@@ -1135,7 +1147,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://platform.claude.com/docs/en/models/overview",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-28",
           "releaseSourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
           "releaseKind": "API release"
@@ -1147,7 +1159,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://platform.claude.com/docs/en/models/overview",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-10-15",
           "releaseSourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
           "releaseKind": "API release"
@@ -1159,7 +1171,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-06-09",
           "releaseSourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
           "releaseKind": "API release"
@@ -1171,7 +1183,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-07-24",
           "releaseSourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
           "releaseKind": "API release"
@@ -1183,7 +1195,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-05-28",
           "releaseSourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
           "releaseKind": "API release"
@@ -1195,7 +1207,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-04-16",
           "releaseSourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
           "releaseKind": "API release"
@@ -1207,7 +1219,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-02-05",
           "releaseSourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
           "releaseKind": "API release"
@@ -1219,7 +1231,7 @@
           "group": "Reasoning & productivity",
           "status": "retiring",
           "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-11-24",
           "releaseSourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
           "releaseKind": "API release"
@@ -1231,7 +1243,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-06-30",
           "releaseSourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
           "releaseKind": "API release"
@@ -1243,7 +1255,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-02-17",
           "releaseSourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
           "releaseKind": "API release"
@@ -1255,7 +1267,7 @@
           "group": "Reasoning & productivity",
           "status": "retiring",
           "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-09-29",
           "releaseSourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
           "releaseKind": "API release"
@@ -1267,7 +1279,7 @@
           "group": "Restricted research models",
           "status": "restricted",
           "sourceUrl": "https://www.anthropic.com/news/cyber-verification-program",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-01",
           "releaseSourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
           "releaseKind": "API release"
@@ -1279,7 +1291,7 @@
           "group": "Restricted research models",
           "status": "restricted",
           "sourceUrl": "https://www.anthropic.com/claude/mythos",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-06-09",
           "releaseSourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
           "releaseKind": "API release"
@@ -1291,7 +1303,7 @@
           "group": "Restricted research models",
           "status": "retiring",
           "sourceUrl": "https://www.anthropic.com/claude/mythos",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-04-07",
           "releaseSourceUrl": "https://www.anthropic.com/glasswing",
           "releaseKind": "Research preview"
@@ -1303,7 +1315,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://www.anthropic.com/claude-haiku-5-5",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-10-07",
           "releaseSourceUrl": "https://www.anthropic.com/claude-haiku-5-5",
           "releaseKind": "API release"
@@ -1315,7 +1327,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://platform.claude.com/docs/en/models/overview",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-11-09",
           "releaseSourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
           "releaseKind": "API release"
@@ -1327,7 +1339,7 @@
           "group": "Restricted research models",
           "status": "restricted",
           "sourceUrl": "https://platform.claude.com/docs/en/models/overview",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-11-09",
           "releaseSourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
           "releaseKind": "API release"
@@ -1339,7 +1351,7 @@
           "group": "Reasoning & productivity",
           "status": "retiring",
           "sourceUrl": "https://platform.claude.com/docs/en/build-with-claude/claude-on-amazon-bedrock-legacy",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-08-05",
           "releaseSourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
           "releaseKind": "API release",
@@ -1352,8 +1364,8 @@
       "name": "Google",
       "family": "Gemini · Gemma",
       "catalogUrl": "https://aistudio.google.com/docs/models",
-      "checkedAt": "2026-12-07",
-      "note": "Gemini API models, managed agents, restricted cyber models, Genie world models, Google Cloud Veo, downloadable Gemma families and health foundation models. Earlier versions remain listed. Equivalent snapshots, quantizations and packaging are grouped; availability and release context can differ by platform.",
+      "checkedAt": "2026-12-14",
+      "note": "Gemini API and Google Cloud models, managed agents, restricted cyber variants, world models, Gemma and health-model families. Earlier versions remain listed while offered. Access and retirement schedules differ by platform; snapshots, aliases and equivalent packaging are grouped.",
       "featured": {
         "capable": "gemini-4-carbon",
         "everyday": "gemini-4-hydrogen"
@@ -1362,15 +1374,14 @@
         {
           "id": "gemini-4-argon",
           "name": "Gemini 4 Argon",
-          "purpose": "Multimodal model for software engineering, scientific analysis and agents, with a million-token context. Deprecated: from December 15, 2026, API requests will route to Gemini 4 Carbon and Argon will leave AI Studio.",
+          "purpose": "Multimodal model for software engineering, scientific analysis and agents. The Gemini API will redirect it to Carbon on December 15, 2026; Google Cloud separately retains Argon through at least October 13, 2027.",
           "group": "Reasoning & productivity",
-          "status": "retiring",
-          "sourceUrl": "https://aistudio.google.com/docs/models/gemini-4-argon",
-          "checkedAt": "2026-12-07",
+          "status": "available",
+          "sourceUrl": "https://docs.cloud.google.com/gemini/platform/models/gemini/4-argon",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-10-13",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
-          "releaseKind": "API release",
-          "retirementAt": "2026-12-15"
+          "releaseKind": "API release"
         },
         {
           "id": "gemini-3-8-flash",
@@ -1379,7 +1390,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-02",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -1391,7 +1402,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-07-21",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -1399,24 +1410,24 @@
         {
           "id": "gemini-3-7-flash",
           "name": "Gemini 3.7 Flash",
-          "purpose": "Former model endpoint now redirects to Gemini 3.8 Flash; no longer served as a distinct model.",
+          "purpose": "Earlier Flash model for software engineering and multimodal analysis. Its Gemini API endpoint redirects to 3.8 Flash; Google Cloud still serves the distinct model, with retirement scheduled for January 28, 2027.",
           "group": "Reasoning & productivity",
-          "status": "retired",
-          "sourceUrl": "https://aistudio.google.com/docs/changelog",
-          "checkedAt": "2026-12-07",
+          "status": "retiring",
+          "sourceUrl": "https://docs.cloud.google.com/gemini/platform/models/gemini/3-7-flash",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-08-13",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release",
-          "retirementAt": "2026-10-08"
+          "retirementAt": "2027-01-28"
         },
         {
           "id": "gemini-3-6-flash",
           "name": "Gemini 3.6 Flash",
-          "purpose": "Multimodal Flash model for analytical and tool-based workflows. Supports agentic video understanding, in which the model selectively inspects relevant segments instead of processing every frame.",
+          "purpose": "Multimodal Flash model for analytical and tool-based workflows, including selective video inspection. Still offered in the Gemini API; Google Cloud separately schedules its deployment for retirement on January 28, 2027.",
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-07-21",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -1424,15 +1435,14 @@
         {
           "id": "gemini-3-5-flash",
           "name": "Gemini 3.5 Flash",
-          "purpose": "Former model endpoint now redirects to Gemini 3.6 Flash; no longer served as a distinct model.",
+          "purpose": "Earlier multimodal Flash model for coding and tool-driven work. Its Gemini API endpoint redirects to 3.6 Flash; Google Cloud separately retains the original model through at least May 19, 2027.",
           "group": "Reasoning & productivity",
-          "status": "retired",
-          "sourceUrl": "https://aistudio.google.com/docs/changelog",
-          "checkedAt": "2026-12-07",
+          "status": "available",
+          "sourceUrl": "https://docs.cloud.google.com/gemini/platform/models/gemini/3-5-flash",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-05-19",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
-          "releaseKind": "API release",
-          "retirementAt": "2026-10-08"
+          "releaseKind": "API release"
         },
         {
           "id": "gemini-3-1-flash-lite",
@@ -1441,7 +1451,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-05-07",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -1453,7 +1463,7 @@
           "group": "Reasoning & productivity",
           "status": "preview",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-02-19",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API preview"
@@ -1465,7 +1475,7 @@
           "group": "Reasoning & productivity",
           "status": "preview",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-12-17",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API preview"
@@ -1477,7 +1487,7 @@
           "group": "Voice and audio",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-15",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -1489,7 +1499,7 @@
           "group": "Voice and audio",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-15",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -1501,7 +1511,7 @@
           "group": "Voice and audio",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-22",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -1513,7 +1523,7 @@
           "group": "Voice and audio",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-22",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -1521,11 +1531,11 @@
         {
           "id": "gemini-3-5-transcribe",
           "name": "Gemini 3.5 Transcribe",
-          "purpose": "Speech recognition with speaker attribution, word timestamps and vocabulary hints. Its Smart mode also applies spoken editing, rewriting and formatting instructions to dictation or existing text.",
+          "purpose": "Earlier recorded-audio transcription model with speaker attribution, word timestamps and vocabulary hints. Smart mode supports spoken editing and formatting; remains offered alongside Transcribe 1.",
           "group": "Voice and audio",
           "status": "available",
-          "sourceUrl": "https://aistudio.google.com/docs/transcribe",
-          "checkedAt": "2026-12-07",
+          "sourceUrl": "https://aistudio.google.com/docs/models/gemini-3.5-transcribe",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-08-26",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -1537,7 +1547,7 @@
           "group": "Voice and audio",
           "status": "preview",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-06-09",
           "releaseSourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-3-5-translate/",
           "releaseKind": "API preview"
@@ -1549,7 +1559,7 @@
           "group": "Voice and audio",
           "status": "preview",
           "sourceUrl": "https://aistudio.google.com/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-03-26",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API preview"
@@ -1561,7 +1571,7 @@
           "group": "Voice and audio",
           "status": "retiring",
           "sourceUrl": "https://aistudio.google.com/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-04-15",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API preview"
@@ -1573,7 +1583,7 @@
           "group": "Images, video and music",
           "status": "retiring",
           "sourceUrl": "https://aistudio.google.com/docs/changelog",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-05-28",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -1585,7 +1595,7 @@
           "group": "Images, video and music",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-06-30",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -1597,7 +1607,7 @@
           "group": "Images, video and music",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-05-28",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -1605,15 +1615,14 @@
         {
           "id": "gemini-omni-flash",
           "name": "Gemini Omni 1.1 Flash",
-          "purpose": "Earlier video generation and editing model, no longer served separately. Since December 3, 2026, its API endpoint routes requests to Gemini Omni 1.2 Flash.",
+          "purpose": "Earlier video generation and editing model retained as a deprecated Google Cloud preview, without a specified shutdown date. Its Gemini API endpoint has redirected to Omni 1.2 Flash since December 10, 2026.",
           "group": "Images, video and music",
-          "status": "retired",
-          "sourceUrl": "https://aistudio.google.com/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "status": "retiring",
+          "sourceUrl": "https://docs.cloud.google.com/gemini/platform/models/gemini/omni-1-1-flash",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-08-27",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
-          "releaseKind": "API release",
-          "retirementAt": "2026-12-03"
+          "releaseKind": "API release"
         },
         {
           "id": "veo-3-1",
@@ -1622,7 +1631,7 @@
           "group": "Images, video and music",
           "status": "available",
           "sourceUrl": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/veo/3-1-generate",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-11-17",
           "releaseSourceUrl": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/veo/3-1-generate",
           "releaseKind": "Google Cloud GA"
@@ -1634,7 +1643,7 @@
           "group": "Images, video and music",
           "status": "preview",
           "sourceUrl": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/veo/3-1-generate",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-04-02",
           "releaseSourceUrl": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/veo/3-1-generate",
           "releaseKind": "Google Cloud preview"
@@ -1646,7 +1655,7 @@
           "group": "Images, video and music",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-03",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -1658,7 +1667,7 @@
           "group": "Images, video and music",
           "status": "preview",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-03-25",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API preview"
@@ -1670,7 +1679,7 @@
           "group": "Reasoning & productivity",
           "status": "retired",
           "sourceUrl": "https://aistudio.google.com/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-06-17",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release",
@@ -1683,7 +1692,7 @@
           "group": "Reasoning & productivity",
           "status": "retired",
           "sourceUrl": "https://aistudio.google.com/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-06-17",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release",
@@ -1696,7 +1705,7 @@
           "group": "Reasoning & productivity",
           "status": "existing-users",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-07-22",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -1708,7 +1717,7 @@
           "group": "Images, video and music",
           "status": "retiring",
           "sourceUrl": "https://aistudio.google.com/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-10-02",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -1716,11 +1725,11 @@
         {
           "id": "gemini-2-5-flash-live",
           "name": "Gemini 2.5 Flash Live",
-          "purpose": "Earlier native-audio preview for established realtime voice workflows. The lifecycle table now lists March 31, 2027 as the earliest possible shutdown date.",
+          "purpose": "Earlier native-audio preview for realtime voice workflows. Gemini API lists March 31, 2027 as the earliest possible shutdown; the separately managed Google Cloud native-audio version retired December 13, 2026.",
           "group": "Voice and audio",
           "status": "retiring",
           "sourceUrl": "https://aistudio.google.com/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-12-12",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API preview"
@@ -1732,7 +1741,7 @@
           "group": "Voice and audio",
           "status": "retiring",
           "sourceUrl": "https://aistudio.google.com/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-05-20",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API preview"
@@ -1744,7 +1753,7 @@
           "group": "Voice and audio",
           "status": "retiring",
           "sourceUrl": "https://aistudio.google.com/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-05-20",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API preview"
@@ -1756,7 +1765,7 @@
           "group": "Search and retrieval",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models/gemini-embedding-2",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-04-22",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -1768,7 +1777,7 @@
           "group": "Search and retrieval",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-07-14",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -1780,7 +1789,7 @@
           "group": "Images, video and music",
           "status": "preview",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-03-25",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API preview"
@@ -1788,14 +1797,15 @@
         {
           "id": "lyria-realtime",
           "name": "Lyria RealTime",
-          "purpose": "Streaming music model for interactive composition. Allows musical direction to change during generation rather than producing a single fixed track.",
+          "purpose": "Interactive streaming music model scheduled to shut down on December 15, 2026 in the Gemini API and AI Studio. Requests will not reroute, and Google lists no drop-in realtime replacement.",
           "group": "Images, video and music",
-          "status": "preview",
-          "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "status": "retiring",
+          "sourceUrl": "https://aistudio.google.com/docs/models/lyria-realtime-exp",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-05-20",
           "releaseSourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-developer-updates-io-2025/",
-          "releaseKind": "API preview"
+          "releaseKind": "API preview",
+          "retirementAt": "2026-12-15"
         },
         {
           "id": "gemini-deep-research",
@@ -1804,7 +1814,7 @@
           "group": "Research and agents",
           "status": "preview",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-04-21",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "Agent preview"
@@ -1816,7 +1826,7 @@
           "group": "Research and agents",
           "status": "preview",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-04-21",
           "releaseSourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/next-Generation-gemini-deep-research/",
           "releaseKind": "API preview"
@@ -1824,11 +1834,11 @@
         {
           "id": "antigravity-agent",
           "name": "Antigravity Agent",
-          "purpose": "Managed development agent for coding, file operations and browser-based work. The current September preview replaces the May endpoint, scheduled to shut down October 5, 2026.",
+          "purpose": "Managed development agent for coding, file operations and browser-based work. The September 2026 preview is the current version of this multi-step development workflow.",
           "group": "Research and agents",
           "status": "preview",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-17",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API preview"
@@ -1840,7 +1850,7 @@
           "group": "Robotics",
           "status": "preview",
           "sourceUrl": "https://aistudio.google.com/docs/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-07-30",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API preview"
@@ -1852,7 +1862,7 @@
           "group": "Robotics",
           "status": "retired",
           "sourceUrl": "https://aistudio.google.com/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-04-14",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API preview",
@@ -1861,11 +1871,11 @@
         {
           "id": "gemini-3-5-transcribe-live",
           "name": "Gemini 3.5 Transcribe Live",
-          "purpose": "Streaming speech recognition for live dictation and conversations. Smart mode maintains text across a session and applies spoken edits, returning the revised text after each turn.",
+          "purpose": "Earlier streaming speech-recognition model for realtime dictation and voice editing. Remains offered alongside Transcribe Live 1, without an announced shutdown date.",
           "group": "Voice and audio",
           "status": "available",
-          "sourceUrl": "https://aistudio.google.com/docs/live-api/live-transcribe",
-          "checkedAt": "2026-12-07",
+          "sourceUrl": "https://aistudio.google.com/docs/models/gemini-3.5-transcribe",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-08-26",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -1877,7 +1887,7 @@
           "group": "Robotics",
           "status": "preview",
           "sourceUrl": "https://aistudio.google.com/docs/robotics-streaming",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-07-30",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API preview"
@@ -1889,7 +1899,7 @@
           "group": "Images, video and music",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models/gemini-nano-banana-2.1",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-10-06",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -1901,7 +1911,7 @@
           "group": "Research and agents",
           "status": "retired",
           "sourceUrl": "https://aistudio.google.com/docs/deprecations",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-12-11",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "Agent preview",
@@ -1914,7 +1924,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://ai.google.dev/gemma/docs/core",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-03-31",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Weights release"
@@ -1926,7 +1936,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://ai.google.dev/gemma/docs/core",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-03-31",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Weights release"
@@ -1938,7 +1948,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://ai.google.dev/gemma/docs/core",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-06-03",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Weights release"
@@ -1950,7 +1960,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://ai.google.dev/gemma/docs/core",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-03-31",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Weights release"
@@ -1962,7 +1972,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://ai.google.dev/gemma/docs/core",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-03-31",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Weights release"
@@ -1974,7 +1984,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://ai.google.dev/gemma/docs/core/model_card_3",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-03-10",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -1986,7 +1996,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://gemma.ai/models/gemma-3n/",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-06-26",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -1998,7 +2008,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://ai.google.dev/gemma/docs/core/model_card_2",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-06-27",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -2010,7 +2020,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://ai.google.dev/gemma/docs/core/model_card",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-04-05",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -2022,7 +2032,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://ai.google.dev/gemma/docs/core/model_card",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-02-21",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -2034,7 +2044,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://huggingface.co/google/codegemma-7b-it",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-04-09",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -2046,7 +2056,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://ai.google.dev/gemma/docs/recurrentgemma",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-04-09",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -2058,7 +2068,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://ai.google.dev/gemma/docs/functiongemma",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-12-18",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -2070,7 +2080,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://ai.google.dev/gemma/docs/paligemma",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-05-14",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -2082,7 +2092,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://ai.google.dev/gemma/docs/paligemma/model-card-2",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-12-05",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -2094,7 +2104,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://ai.google.dev/gemma/docs/paligemma/model-card-2",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-02-19",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -2106,7 +2116,7 @@
           "group": "Moderation",
           "status": "open-weights",
           "sourceUrl": "https://ai.google.dev/gemma/docs/shieldgemma",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-07-31",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -2118,7 +2128,7 @@
           "group": "Moderation",
           "status": "open-weights",
           "sourceUrl": "https://ai.google.dev/gemma/docs/shieldgemma",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-03-10",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -2130,7 +2140,7 @@
           "group": "Search and retrieval",
           "status": "open-weights",
           "sourceUrl": "https://ai.google.dev/gemma/docs/embeddinggemma",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-09-04",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -2142,7 +2152,7 @@
           "group": "Search and retrieval",
           "status": "open-weights",
           "sourceUrl": "https://ai.google.dev/gemma/docs/embeddinggemma/model_card_2",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-10-06",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -2154,7 +2164,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-01-15",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -2166,7 +2176,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://developers.google.com/health-ai-developer-foundations/medgemma",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-01-13",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -2178,7 +2188,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://developers.google.com/health-ai-developer-foundations/medgemma",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-05-20",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -2190,7 +2200,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://developers.googleblog.com/en/t5gemma/",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-07-09",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -2202,7 +2212,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/t5gemma-2/",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-12-18",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -2210,11 +2220,11 @@
         {
           "id": "datagemma",
           "name": "DataGemma",
-          "purpose": "Research models connecting generated statements to public statistics through Data Commons retrieval; RIG and RAG variants grouped.",
+          "purpose": "Archived research models combining Gemma with Data Commons for retrieval-assisted quantitative answers. RIG and RAG weights remain downloadable; the associated hosted endpoint and experiment notebooks have retired.",
           "group": "Search and retrieval",
           "status": "open-weights",
-          "sourceUrl": "https://ai.google.dev/gemma/docs/datagemma",
-          "checkedAt": "2026-12-07",
+          "sourceUrl": "https://gemma.ai/models/datagemma/",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-09-12",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -2226,7 +2236,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://ai.google.dev/gemma/docs/gemma-aps",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-10-15",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -2238,7 +2248,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://huggingface.co/google/gemma-2-2b-jpn-it",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-10-03",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Family debut"
@@ -2250,7 +2260,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://ai.google.dev/gemma/docs/diffusiongemma/model_card",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-06-10",
           "releaseSourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/diffusion-gemma-faster-text-generation/",
           "releaseKind": "Open weights"
@@ -2265,7 +2275,7 @@
           "releasedAt": "2025-09-12",
           "releaseSourceUrl": "https://research.google/blog/vaultgemma-the-worlds-most-capable-differentially-private-llm/",
           "releaseKind": "Weights release",
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         {
           "id": "codegemma-1-1",
@@ -2277,7 +2287,7 @@
           "releasedAt": "2024-05-03",
           "releaseSourceUrl": "https://ai.google.dev/gemma/docs/releases",
           "releaseKind": "Weights release",
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         {
           "id": "gemini-4-carbon",
@@ -2286,7 +2296,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models/gemini-4-carbon",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-11-10",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API general availability"
@@ -2298,7 +2308,7 @@
           "group": "Images, video and music",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models/genie-4",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-11-19",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -2310,7 +2320,7 @@
           "group": "Images, video and music",
           "status": "product-access",
           "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-01-29",
           "releaseSourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/",
           "releaseKind": "Project Genie product preview"
@@ -2322,7 +2332,7 @@
           "group": "Images, video and music",
           "status": "available",
           "sourceUrl": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/veo/3-1-generate",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-11-17",
           "releaseSourceUrl": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/veo/3-1-generate",
           "releaseKind": "Google Cloud GA"
@@ -2334,7 +2344,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models/gemini-4-hydrogen",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-11-12",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -2346,7 +2356,7 @@
           "group": "Search and retrieval",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models/gemini-decision-1",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-11-11",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -2358,7 +2368,7 @@
           "group": "Images, video and music",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models/gemini-omni-flash",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-11-05",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -2370,7 +2380,7 @@
           "group": "Research and agents",
           "status": "restricted",
           "sourceUrl": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-8-flash-cyber",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-16",
           "releaseSourceUrl": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-8-flash-cyber",
           "releaseKind": "Restricted Cloud release"
@@ -2382,7 +2392,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models/gemini-4-neon",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-11-18",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -2394,7 +2404,7 @@
           "group": "Voice and audio",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models/gemini-4-live",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-12-02",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -2406,7 +2416,7 @@
           "group": "Voice and audio",
           "status": "available",
           "sourceUrl": "https://aistudio.google.com/docs/models/gemini-4-live-translate",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-12-02",
           "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
           "releaseKind": "API release"
@@ -2418,7 +2428,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://gemma.ai/models/cellgemma/model-card/",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-12-01",
           "releaseSourceUrl": "https://gemma.ai/models/releases/",
           "releaseKind": "Open weights"
@@ -2430,7 +2440,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-12-03",
           "releaseSourceUrl": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
           "releaseKind": "Open weights"
@@ -2442,7 +2452,7 @@
           "group": "Voice and audio",
           "status": "open-weights",
           "sourceUrl": "https://developers.google.com/health-ai-developer-foundations/medasr",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releaseNote": "The January 13, 2026 announcement describes MedASR as recently released; its model card gives a creation date, not a public launch date. Exact release date remains unverified."
         },
         {
@@ -2452,7 +2462,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://developers.google.com/health-ai-developer-foundations/txgemma/model-card",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releaseNote": "The current official catalog and model card confirm downloadable models; an exact original public release date was not established in this review."
         },
         {
@@ -2462,7 +2472,7 @@
           "group": "Search and retrieval",
           "status": "open-weights",
           "sourceUrl": "https://developers.google.com/health-ai-developer-foundations/medsiglip",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-07-09",
           "releaseSourceUrl": "https://research.google/blog/medgemma-our-most-capable-open-models-for-health-ai-development/",
           "releaseKind": "Open weights"
@@ -2474,7 +2484,7 @@
           "group": "Search and retrieval",
           "status": "open-weights",
           "sourceUrl": "https://developers.google.com/health-ai-developer-foundations/hear/model-card",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releaseNote": "The current official health-model catalog confirms open weights; an exact original public release date was not established in this review."
         },
         {
@@ -2484,7 +2494,7 @@
           "group": "Vision and perception",
           "status": "open-weights",
           "sourceUrl": "https://developers.google.com/health-ai-developer-foundations/path-foundation/model-card",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-03-08",
           "releaseSourceUrl": "https://research.google/blog/health-specific-embedding-tools-for-dermatology-and-pathology/",
           "releaseKind": "Research API release"
@@ -2496,7 +2506,7 @@
           "group": "Vision and perception",
           "status": "open-weights",
           "sourceUrl": "https://developers.google.com/health-ai-developer-foundations/derm-foundation",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-03-08",
           "releaseSourceUrl": "https://research.google/blog/health-specific-embedding-tools-for-dermatology-and-pathology/",
           "releaseKind": "Research API release"
@@ -2508,8 +2518,154 @@
           "group": "Vision and perception",
           "status": "open-weights",
           "sourceUrl": "https://developers.google.com/health-ai-developer-foundations/cxr-foundation",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releaseNote": "The current official catalog confirms continued access for existing applications; the exact original public release date remains unverified."
+        },
+        {
+          "id": "nano-banana-3",
+          "name": "Gemini Nano Banana 3",
+          "purpose": "Image generation and editing with native transparency, layer decomposition, masked edits and editable SVG output. Supports images up to 8K; generally available on the paid API tier.",
+          "group": "Images, video and music",
+          "status": "available",
+          "sourceUrl": "https://aistudio.google.com/docs/models/gemini-nano-banana-3",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2026-12-08",
+          "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
+          "releaseKind": "API release"
+        },
+        {
+          "id": "gemini-transcribe-1",
+          "name": "Gemini Transcribe 1",
+          "purpose": "Speech recognition for recordings up to eight hours, with vocabulary guidance and voice-directed editing. Supports word timestamps and speaker attribution for shorter recordings; diarization is limited to 15 minutes.",
+          "group": "Voice and audio",
+          "status": "available",
+          "sourceUrl": "https://aistudio.google.com/docs/models/gemini-transcribe-1",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2026-12-10",
+          "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
+          "releaseKind": "API release"
+        },
+        {
+          "id": "gemini-transcribe-live-1",
+          "name": "Gemini Transcribe Live 1",
+          "purpose": "Streaming speech recognition and voice editing in 88 languages, including telephony audio. Sessions last up to ten minutes; this realtime version does not provide speaker attribution or word timestamps.",
+          "group": "Voice and audio",
+          "status": "available",
+          "sourceUrl": "https://aistudio.google.com/docs/models/gemini-transcribe-live-1",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2026-12-10",
+          "releaseSourceUrl": "https://aistudio.google.com/docs/changelog",
+          "releaseKind": "API release"
+        },
+        {
+          "id": "gemini-4-argon-cyber-permissive",
+          "name": "Gemini 4 Argon Cyber Permissive",
+          "purpose": "Restricted defensive-cybersecurity version of Argon offered through Google's Fairwind allowlist. Uses a more permissive cyber policy than the general model; computer use is not supported.",
+          "group": "Research and agents",
+          "status": "restricted",
+          "sourceUrl": "https://docs.cloud.google.com/gemini/platform/models/gemini/4-argon",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2026-10-13",
+          "releaseSourceUrl": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+          "releaseKind": "Restricted API release"
+        },
+        {
+          "id": "gemini-4-carbon-cyber-permissive",
+          "name": "Gemini 4 Carbon for cyber",
+          "purpose": "Restricted defensive-cybersecurity version of Carbon for approved organizations. Separate access approval applies; computer use is not supported.",
+          "group": "Research and agents",
+          "status": "restricted",
+          "sourceUrl": "https://docs.cloud.google.com/gemini/platform/models/gemini/4-carbon",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2026-11-10",
+          "releaseSourceUrl": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+          "releaseKind": "Restricted API release"
+        },
+        {
+          "id": "gemini-4-neon-cyber-permissive",
+          "name": "Gemini 4 Neon for cyber",
+          "purpose": "Restricted defensive-cybersecurity version of Neon for approved organizations. Supports computer use, with access granted separately from the general model.",
+          "group": "Research and agents",
+          "status": "restricted",
+          "sourceUrl": "https://docs.cloud.google.com/gemini/platform/models/gemini/4-neon",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2026-11-23",
+          "releaseSourceUrl": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+          "releaseKind": "Restricted API release"
+        },
+        {
+          "id": "lyria-2",
+          "name": "Lyria 2",
+          "purpose": "Google Cloud music model generating short audio clips from English text prompts. Produces WAV audio at 48 kHz, with a maximum clip length of 32.8 seconds.",
+          "group": "Images, video and music",
+          "status": "available",
+          "sourceUrl": "https://docs.cloud.google.com/gemini/platform/models/lyria/lyria-002",
+          "checkedAt": "2026-12-14",
+          "releaseNote": "Official sources disagree on the original GA date: the current model card says October 27, 2025, while earlier Cloud release notes describe GA on May 20, 2025. The exact original release date remains unresolved."
+        },
+        {
+          "id": "text-embedding-005",
+          "name": "Text Embedding 005",
+          "purpose": "Google Cloud text embedding model for English and code retrieval. Produces vectors for semantic search and classification; scheduled to retire April 1, 2027.",
+          "group": "Search and retrieval",
+          "status": "retiring",
+          "sourceUrl": "https://docs.cloud.google.com/gemini/platform/models/embeddings/get-text-embeddings",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2024-11-18",
+          "releaseSourceUrl": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+          "releaseKind": "Google Cloud API release",
+          "retirementAt": "2027-04-01"
+        },
+        {
+          "id": "text-embedding-004",
+          "name": "Text Embedding 004",
+          "purpose": "Earlier Google Cloud text embedding model retained for established retrieval and classification systems. Scheduled to retire April 1, 2027.",
+          "group": "Search and retrieval",
+          "status": "retiring",
+          "sourceUrl": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2024-05-14",
+          "releaseSourceUrl": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+          "releaseKind": "Google Cloud API release",
+          "retirementAt": "2027-04-01"
+        },
+        {
+          "id": "text-multilingual-embedding-002",
+          "name": "Text Multilingual Embedding 002",
+          "purpose": "Google Cloud multilingual embedding model for semantic search across languages. Scheduled to retire April 1, 2027.",
+          "group": "Search and retrieval",
+          "status": "retiring",
+          "sourceUrl": "https://docs.cloud.google.com/gemini/platform/models/embeddings/get-text-embeddings",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2024-05-14",
+          "releaseSourceUrl": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+          "releaseKind": "Google Cloud API release",
+          "retirementAt": "2027-04-01"
+        },
+        {
+          "id": "multimodalembedding-001",
+          "name": "Multimodal Embedding 001",
+          "purpose": "Google Cloud embedding model mapping images, video and text into a shared representation for retrieval and comparison. Scheduled to retire April 1, 2027.",
+          "group": "Search and retrieval",
+          "status": "retiring",
+          "sourceUrl": "https://docs.cloud.google.com/gemini/platform/models/embeddings/get-multimodal-embeddings",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2024-02-12",
+          "releaseSourceUrl": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+          "releaseKind": "Google Cloud API release",
+          "retirementAt": "2027-04-01"
+        },
+        {
+          "id": "gemini-omni-flash-preview",
+          "name": "Gemini Omni Flash Preview",
+          "purpose": "Original Google Cloud preview for video generation and editing from text or reference media. Deprecated since November 6, 2026 in favor of Omni 1.2 Flash; no shutdown date is specified on its current card.",
+          "group": "Images, video and music",
+          "status": "retiring",
+          "sourceUrl": "https://docs.cloud.google.com/gemini/platform/models/gemini/omni-flash-preview",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2026-06-30",
+          "releaseSourceUrl": "https://docs.cloud.google.com/gemini/platform/models/gemini/omni-flash-preview",
+          "releaseKind": "Google Cloud API preview"
         }
       ]
     },
@@ -2518,11 +2674,11 @@
       "name": "Meta",
       "family": "Muse · Llama",
       "catalogUrl": "https://dev.meta.ai/products/meta-model-api",
-      "checkedAt": "2026-12-07",
-      "note": "Muse API and product models, SAM vision tools, and downloadable Muse/Llama and moderation weights. Earlier versions remain listed; aliases and quantizations are grouped. Announced-only models are excluded.",
+      "checkedAt": "2026-12-14",
+      "note": "Muse API and product models; downloadable Muse, Llama, moderation, speech, audio, segmentation, perception and world-model families. Earlier named versions remain listed; size variants, quantizations and equivalent packaging are grouped. Research-weight licenses and access terms vary. Announced-only models are excluded from current offerings.",
       "featured": {
         "capable": "muse-wonder-full",
-        "everyday": "muse-ember"
+        "everyday": "muse-ember-1-1"
       },
       "models": [
         {
@@ -2532,7 +2688,7 @@
           "group": "Muse models",
           "status": "product-access",
           "sourceUrl": "https://dev.meta.ai/resources/blog/build-with-muse-wonder",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-10-12",
           "releaseSourceUrl": "https://dev.meta.ai/resources/blog/build-with-muse-wonder",
           "releaseKind": "Product release"
@@ -2544,7 +2700,7 @@
           "group": "Muse models",
           "status": "preview",
           "sourceUrl": "https://dev.meta.ai/models/muse-spark",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-02",
           "releaseSourceUrl": "https://research.meta.ai/blog/introducing-muse-spark-1-3",
           "releaseKind": "Public preview"
@@ -2556,7 +2712,7 @@
           "group": "Muse models",
           "status": "preview",
           "sourceUrl": "https://dev.meta.ai/models/muse-image",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-07-07",
           "releaseSourceUrl": "https://about.fb.com/news/2026/07/introducing-muse-image-meta-ai/",
           "releaseKind": "Product release"
@@ -2568,7 +2724,7 @@
           "group": "Muse models",
           "status": "announced",
           "sourceUrl": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releaseNote": "Preview announced July 7, 2026; public availability is not established by the checked source."
         },
         {
@@ -2578,7 +2734,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://ai.meta.com/blog/llama-4-multimodal-intelligence/",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-04-05",
           "releaseSourceUrl": "https://ai.meta.com/blog/llama-4-multimodal-intelligence/",
           "releaseKind": "Open weights"
@@ -2590,7 +2746,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://ai.meta.com/blog/llama-4-multimodal-intelligence/",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-04-05",
           "releaseSourceUrl": "https://ai.meta.com/blog/llama-4-multimodal-intelligence/",
           "releaseKind": "Open weights"
@@ -2602,7 +2758,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://github.com/meta-llama/llama-models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-12-06",
           "releaseSourceUrl": "https://github.com/meta-llama/llama-models/blob/main/models/llama3_3/LICENSE",
           "releaseKind": "Open weights"
@@ -2614,7 +2770,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://github.com/meta-llama/llama-models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-09-25",
           "releaseSourceUrl": "https://about.fb.com/br/news/2024/09/conheca-o-llama-3-2-da-nuvem-para-a-borda-e-agora-com-visao/",
           "releaseKind": "Open weights"
@@ -2626,7 +2782,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://github.com/meta-llama/llama-models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-09-25",
           "releaseSourceUrl": "https://about.fb.com/br/news/2024/09/conheca-o-llama-3-2-da-nuvem-para-a-borda-e-agora-com-visao/",
           "releaseKind": "Open weights"
@@ -2638,7 +2794,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://github.com/meta-llama/llama-models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-09-25",
           "releaseSourceUrl": "https://about.fb.com/br/news/2024/09/conheca-o-llama-3-2-da-nuvem-para-a-borda-e-agora-com-visao/",
           "releaseKind": "Open weights"
@@ -2650,7 +2806,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://github.com/meta-llama/llama-models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-09-25",
           "releaseSourceUrl": "https://about.fb.com/br/news/2024/09/conheca-o-llama-3-2-da-nuvem-para-a-borda-e-agora-com-visao/",
           "releaseKind": "Open weights"
@@ -2662,7 +2818,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://github.com/meta-llama/llama-models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-07-23",
           "releaseSourceUrl": "https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/LICENSE",
           "releaseKind": "Open weights"
@@ -2674,7 +2830,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://github.com/meta-llama/llama-models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-07-23",
           "releaseSourceUrl": "https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/LICENSE",
           "releaseKind": "Open weights"
@@ -2686,7 +2842,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://github.com/meta-llama/llama-models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-07-23",
           "releaseSourceUrl": "https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/LICENSE",
           "releaseKind": "Open weights"
@@ -2698,7 +2854,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://github.com/meta-llama/llama-models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-04-18",
           "releaseSourceUrl": "https://github.com/meta-llama/llama-models/blob/main/models/llama3/LICENSE",
           "releaseKind": "Open weights"
@@ -2710,7 +2866,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://github.com/meta-llama/llama-models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2024-04-18",
           "releaseSourceUrl": "https://github.com/meta-llama/llama-models/blob/main/models/llama3/LICENSE",
           "releaseKind": "Open weights"
@@ -2722,7 +2878,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://about.fb.com/news/2023/07/llama-2/",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2023-07-18",
           "releaseSourceUrl": "https://about.fb.com/news/2023/07/llama-2/",
           "releaseKind": "Family release"
@@ -2734,7 +2890,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://ai.meta.com/blog/code-llama-large-language-model-coding/",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2023-08-24",
           "releaseSourceUrl": "https://ai.meta.com/blog/code-llama-large-language-model-coding/",
           "releaseKind": "Family release"
@@ -2746,7 +2902,7 @@
           "group": "Muse models",
           "status": "preview",
           "sourceUrl": "https://dev.meta.ai/models/muse-spark-1-2",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-08-05",
           "releaseSourceUrl": "https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2",
           "releaseKind": "API preview"
@@ -2758,7 +2914,7 @@
           "group": "Muse models",
           "status": "preview",
           "sourceUrl": "https://dev.meta.ai/models/muse-spark-1-1",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-07-09",
           "releaseSourceUrl": "https://research.meta.ai/blog/introducing-muse-spark-meta-model-api",
           "releaseKind": "API preview"
@@ -2770,7 +2926,7 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://dev.meta.ai/models/muse-glimmer",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-08-10",
           "releaseSourceUrl": "https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model",
           "releaseKind": "Open weights"
@@ -2782,7 +2938,7 @@
           "group": "Voice and audio",
           "status": "preview",
           "sourceUrl": "https://dev.meta.ai/models/muse-voice-transcribe",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-01",
           "releaseSourceUrl": "https://research.meta.ai/blog/introducing-muse-voice-transcribe",
           "releaseKind": "API and product release"
@@ -2794,7 +2950,7 @@
           "group": "Voice and audio",
           "status": "product-access",
           "sourceUrl": "https://research.meta.ai/blog/bringing-your-muse-to-life",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releaseNote": "Documented in Muse on September 23, 2026; the checked sources do not specify its exact public rollout date."
         },
         {
@@ -2804,18 +2960,20 @@
           "group": "Images, video and music",
           "status": "product-access",
           "sourceUrl": "https://research.meta.ai/blog/bringing-your-muse-to-life",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releaseNote": "Introduced September 23, 2026; the exact public rollout date and complete avatar availability are not specified."
         },
         {
           "id": "sam-3-1",
           "name": "SAM 3.1",
-          "purpose": "Image and video segmentation, detection and tracking; available as an API preview and downloadable weights.",
+          "purpose": "Image and video segmentation, detection and tracking, with improved multi-object video efficiency. Available as an API preview and downloadable weights; the date shown is the weights release.",
           "group": "Vision and perception",
           "status": "preview",
           "sourceUrl": "https://dev.meta.ai/models/sam-3-1",
-          "checkedAt": "2026-12-07",
-          "releaseNote": "API preview and weights verified; the original API launch date remains unverified."
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2026-03-27",
+          "releaseSourceUrl": "https://ai.meta.com/blog/segment-anything-model-3/",
+          "releaseKind": "Open weights"
         },
         {
           "id": "llama-guard-4",
@@ -2824,7 +2982,7 @@
           "group": "Moderation",
           "status": "open-weights",
           "sourceUrl": "https://dev.meta.ai/llama/docs/model-cards-and-prompt-formats/llama-guard-4",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-04-29",
           "releaseSourceUrl": "https://ai.meta.com/blog/ai-defenders-program-llama-protection-tools/",
           "releaseKind": "Weights release"
@@ -2836,7 +2994,7 @@
           "group": "Moderation",
           "status": "open-weights",
           "sourceUrl": "https://github.com/meta-llama/PurpleLlama",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releaseNote": "Weights remain listed in the official repository; exact original release date unverified in this check."
         },
         {
@@ -2846,7 +3004,7 @@
           "group": "Moderation",
           "status": "open-weights",
           "sourceUrl": "https://github.com/meta-llama/PurpleLlama",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releaseNote": "Weights remain listed in the official repository; exact original release date unverified in this check."
         },
         {
@@ -2856,7 +3014,7 @@
           "group": "Moderation",
           "status": "open-weights",
           "sourceUrl": "https://github.com/meta-llama/PurpleLlama",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releaseNote": "Weights remain listed in the official repository; exact original release date unverified in this check."
         },
         {
@@ -2866,7 +3024,7 @@
           "group": "Moderation",
           "status": "open-weights",
           "sourceUrl": "https://github.com/meta-llama/PurpleLlama",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releaseNote": "Weights remain listed in the official repository; exact original release date unverified in this check."
         },
         {
@@ -2876,7 +3034,7 @@
           "group": "Moderation",
           "status": "open-weights",
           "sourceUrl": "https://github.com/meta-llama/PurpleLlama",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releaseNote": "Weights remain listed in the official repository; exact original release date unverified in this check."
         },
         {
@@ -2886,7 +3044,7 @@
           "group": "Moderation",
           "status": "open-weights",
           "sourceUrl": "https://github.com/meta-llama/PurpleLlama",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releaseNote": "Weights remain listed in the official repository; exact original release date unverified in this check."
         },
         {
@@ -2896,7 +3054,7 @@
           "group": "Moderation",
           "status": "open-weights",
           "sourceUrl": "https://dev.meta.ai/llama/docs/model-cards-and-prompt-formats/prompt-guard",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-04-29",
           "releaseSourceUrl": "https://ai.meta.com/blog/ai-defenders-program-llama-protection-tools/",
           "releaseKind": "Weights release"
@@ -2908,7 +3066,7 @@
           "group": "Moderation",
           "status": "open-weights",
           "sourceUrl": "https://dev.meta.ai/llama/docs/model-cards-and-prompt-formats/prompt-guard",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2025-04-29",
           "releaseSourceUrl": "https://ai.meta.com/blog/ai-defenders-program-llama-protection-tools/",
           "releaseKind": "Weights release"
@@ -2920,7 +3078,7 @@
           "group": "Muse models",
           "status": "preview",
           "sourceUrl": "https://dev.meta.ai/products/meta-model-api",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-10-12",
           "releaseSourceUrl": "https://dev.meta.ai/resources/blog/build-with-muse-wonder",
           "releaseKind": "API and product release"
@@ -2932,22 +3090,450 @@
           "group": "Open weights",
           "status": "open-weights",
           "sourceUrl": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-10-15",
           "releaseSourceUrl": "https://dev.meta.ai/resources/blog/build-with-muse-spark-open",
           "releaseKind": "Open weights"
         },
         {
           "id": "muse-ember",
-          "name": "Muse Ember",
-          "purpose": "Low-cost multimodal model for bounded agent execution, code changes and document extraction. Supports a million-token context and text, image, audio and video inputs through the API and Muse Code.",
+          "name": "Muse Ember 1.0",
+          "purpose": "Original efficient Muse model for repeated agent tasks, targeted code changes and document extraction. Remains offered alongside Ember 1.1, with a million-token context and multimodal inputs.",
           "group": "Muse models",
           "status": "available",
-          "sourceUrl": "https://dev.meta.ai/models/muse-ember",
-          "checkedAt": "2026-12-07",
+          "sourceUrl": "https://dev.meta.ai/models/muse-ember-1-0",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-11-09",
           "releaseSourceUrl": "https://research.meta.ai/blog/muse-ember",
           "releaseKind": "API release"
+        },
+        {
+          "id": "muse-ember-1-1",
+          "name": "Muse Ember 1.1",
+          "purpose": "Efficient multimodal model for repeated coding subtasks, tool workflows and document extraction. Uses a million-token context with flat pricing across context lengths; Meta recommends it over Ember 1.0 for new work.",
+          "group": "Muse models",
+          "status": "available",
+          "sourceUrl": "https://dev.meta.ai/models/muse-ember",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2026-12-07",
+          "releaseSourceUrl": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+          "releaseKind": "API and product release"
+        },
+        {
+          "id": "seamless-m4t-v2",
+          "name": "SeamlessM4T v2",
+          "purpose": "Multilingual translation across speech and text, plus speech recognition. Uses the revised UnitY2 architecture to improve speech generation and inference latency over v1.",
+          "group": "Voice and audio",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/seamless_communication",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2023-11-30",
+          "releaseSourceUrl": "https://ai.meta.com/blog/seamless-communication/",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "seamless-expressive",
+          "name": "SeamlessExpressive",
+          "purpose": "Speech-to-speech translation designed to preserve vocal style, speech rate and pauses rather than replacing all delivery with a uniform synthetic voice. Download of expressive model artifacts requires Meta approval under a separate research license.",
+          "group": "Voice and audio",
+          "status": "restricted",
+          "sourceUrl": "https://github.com/facebookresearch/seamless_communication",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2023-11-30",
+          "releaseSourceUrl": "https://ai.meta.com/blog/seamless-communication/",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "seamless-streaming",
+          "name": "SeamlessStreaming",
+          "purpose": "Streaming translation and transcription that emits speech or text while incoming speech continues, supporting interactive multilingual applications.",
+          "group": "Voice and audio",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/seamless_communication",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2023-11-30",
+          "releaseSourceUrl": "https://ai.meta.com/blog/seamless-communication/",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "seamless",
+          "name": "Seamless",
+          "purpose": "Combines SeamlessStreaming with an expressive speech component for low-latency translation that preserves vocal delivery. Download of expressive model artifacts requires Meta approval under a separate research license.",
+          "group": "Voice and audio",
+          "status": "restricted",
+          "sourceUrl": "https://github.com/facebookresearch/seamless_communication",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2023-11-30",
+          "releaseSourceUrl": "https://ai.meta.com/blog/seamless-communication/",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "seamless-m4t",
+          "name": "SeamlessM4T",
+          "purpose": "Original multilingual family for speech and text translation and speech recognition. Earlier v1 checkpoints remain downloadable alongside v2 for research and established integrations.",
+          "group": "Voice and audio",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/seamless_communication",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2023-08-22",
+          "releaseSourceUrl": "https://ai.meta.com/blog/seamless-m4t/",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "w2v-bert-2",
+          "name": "W2v-BERT 2.0",
+          "purpose": "Downloadable speech encoder that converts audio into learned representations. Provides a pretrained base for multilingual recognition and translation systems, including the Seamless family.",
+          "group": "Voice and audio",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/seamless_communication",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2023-12-18",
+          "releaseSourceUrl": "https://raw.githubusercontent.com/facebookresearch/seamless_communication/main/README.md",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "musicgen",
+          "name": "MusicGen",
+          "purpose": "Text-conditioned music generation, with melody-guided and stereo variants. Downloadable size variants support local composition and audio-model research.",
+          "group": "Voice and audio",
+          "status": "open-weights",
+          "sourceUrl": "https://raw.githubusercontent.com/facebookresearch/audiocraft/main/docs/MUSICGEN.md",
+          "checkedAt": "2026-12-14",
+          "releaseNote": "The current official AudioCraft documentation confirms downloadable MusicGen checkpoints; an exact original weights-release date was not established in this review."
+        },
+        {
+          "id": "encodec",
+          "name": "EnCodec",
+          "purpose": "Neural audio compression and reconstruction models. Converts waveforms into compact audio codes used for storage and as representations inside generative audio systems.",
+          "group": "Voice and audio",
+          "status": "open-weights",
+          "sourceUrl": "https://raw.githubusercontent.com/facebookresearch/audiocraft/main/docs/ENCODEC.md",
+          "checkedAt": "2026-12-14",
+          "releaseNote": "The current official AudioCraft documentation confirms downloadable EnCodec checkpoints; an exact original weights-release date was not established in this review."
+        },
+        {
+          "id": "multi-band-diffusion",
+          "name": "Multi Band Diffusion",
+          "purpose": "Audio decoders that reconstruct waveforms from EnCodec tokens using diffusion. Provides an alternative reconstruction method for compressed audio and generative audio pipelines.",
+          "group": "Voice and audio",
+          "status": "open-weights",
+          "sourceUrl": "https://raw.githubusercontent.com/facebookresearch/audiocraft/main/docs/MBD.md",
+          "checkedAt": "2026-12-14",
+          "releaseNote": "The current official AudioCraft documentation confirms downloadable Multi Band Diffusion checkpoints; an exact original weights-release date was not established in this review."
+        },
+        {
+          "id": "magnet",
+          "name": "MAGNeT",
+          "purpose": "Non-autoregressive model family generating music or sound effects from text. Generates audio tokens in parallel refinement steps, with size and duration variants grouped here.",
+          "group": "Voice and audio",
+          "status": "open-weights",
+          "sourceUrl": "https://raw.githubusercontent.com/facebookresearch/audiocraft/main/docs/MAGNET.md",
+          "checkedAt": "2026-12-14",
+          "releaseNote": "The current official AudioCraft documentation confirms downloadable MAGNeT checkpoints; an exact original weights-release date was not established in this review."
+        },
+        {
+          "id": "audioseal",
+          "name": "AudioSeal",
+          "purpose": "Audio watermarking models that embed and detect localized signals in generated speech. Supports identifying watermarked segments after an audio clip has been edited.",
+          "group": "Voice and audio",
+          "status": "open-weights",
+          "sourceUrl": "https://raw.githubusercontent.com/facebookresearch/audiocraft/main/docs/WATERMARKING.md",
+          "checkedAt": "2026-12-14",
+          "releaseNote": "The current official AudioCraft documentation confirms downloadable AudioSeal checkpoints; an exact original weights-release date was not established in this review."
+        },
+        {
+          "id": "musicgen-style",
+          "name": "MusicGen Style",
+          "purpose": "Music generation guided jointly by a text prompt and a short audio example. Uses the example to control musical style without requiring a complete reference track.",
+          "group": "Voice and audio",
+          "status": "open-weights",
+          "sourceUrl": "https://raw.githubusercontent.com/facebookresearch/audiocraft/main/docs/MUSICGEN_STYLE.md",
+          "checkedAt": "2026-12-14",
+          "releaseNote": "The current official AudioCraft documentation confirms downloadable MusicGen Style checkpoints; an exact original weights-release date was not established in this review."
+        },
+        {
+          "id": "jasco",
+          "name": "JASCO",
+          "purpose": "Music generation with text plus structured controls such as chords, drums and melody. Downloadable variants support more explicit control of a composition's musical content.",
+          "group": "Voice and audio",
+          "status": "open-weights",
+          "sourceUrl": "https://raw.githubusercontent.com/facebookresearch/audiocraft/main/docs/JASCO.md",
+          "checkedAt": "2026-12-14",
+          "releaseNote": "The current official AudioCraft documentation confirms downloadable JASCO checkpoints; an exact original weights-release date was not established in this review."
+        },
+        {
+          "id": "audiogen",
+          "name": "AudioGen",
+          "purpose": "Text-conditioned sound generation for environmental audio and sound effects. The downloadable AudioCraft model is a reimplementation distinct from the earlier paper's original checkpoint.",
+          "group": "Voice and audio",
+          "status": "open-weights",
+          "sourceUrl": "https://raw.githubusercontent.com/facebookresearch/audiocraft/main/docs/AUDIOGEN.md",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2023-08-02",
+          "releaseSourceUrl": "https://ai.meta.com/blog/audiocraft-musicgen-audiogen-encodec-generative-ai-audio/",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "sam",
+          "name": "Segment Anything Model (SAM)",
+          "purpose": "Original promptable image-segmentation model. Downloadable backbone sizes identify object masks from point or box prompts for annotation and image-processing workflows.",
+          "group": "Vision and perception",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/segment-anything",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2023-04-05",
+          "releaseSourceUrl": "https://ai.meta.com/blog/segment-anything-foundation-model-image-segmentation/",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "sam-2",
+          "name": "SAM 2",
+          "purpose": "Original unified image-and-video segmentation model, with memory for tracking an object across video frames. Earlier checkpoints remain downloadable alongside SAM 2.1.",
+          "group": "Vision and perception",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/sam2",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2024-07-29",
+          "releaseSourceUrl": "https://ai.meta.com/blog/segment-anything-2/",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "sam-2-1",
+          "name": "SAM 2.1",
+          "purpose": "Updated segmentation and tracking checkpoints with improved handling of visually similar objects and occlusions. Offered as downloadable weights and through Amazon SageMaker JumpStart.",
+          "group": "Vision and perception",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/sam2",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2024-09-30",
+          "releaseSourceUrl": "https://raw.githubusercontent.com/facebookresearch/sam2/main/README.md",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "sam-3",
+          "name": "SAM 3",
+          "purpose": "Concept-driven image and video segmentation, detection and tracking from text or visual prompts. The original generation remains downloadable alongside SAM 3.1.",
+          "group": "Vision and perception",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/sam3",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2025-11-19",
+          "releaseSourceUrl": "https://ai.meta.com/blog/sam-3d/",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "sam-3d-objects",
+          "name": "SAM 3D Objects",
+          "purpose": "Reconstructs an object's three-dimensional shape, texture and layout from a single image. Downloadable model for creating 3D assets from ordinary photographs.",
+          "group": "Vision and perception",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/sam-3d-objects",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2025-11-19",
+          "releaseSourceUrl": "https://ai.meta.com/blog/sam-3d/",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "sam-3d-body",
+          "name": "SAM 3D Body",
+          "purpose": "Estimates a full human body mesh and pose from a single image. Supports motion analysis, body tracking and creation of three-dimensional human representations.",
+          "group": "Vision and perception",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/sam-3d-body",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2025-11-19",
+          "releaseSourceUrl": "https://ai.meta.com/blog/sam-3d/",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "sam-audio",
+          "name": "SAM Audio",
+          "purpose": "Separates selected sounds from a recording using text, visual or time-span prompts. Downloadable weights support audio cleanup, source isolation and creative editing.",
+          "group": "Voice and audio",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/sam-audio",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2025-12-16",
+          "releaseSourceUrl": "https://ai.meta.com/blog/sam-audio/",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "sam-audio-judge",
+          "name": "SAM Audio Judge",
+          "purpose": "Evaluates the quality of separated audio against a requested sound, without requiring a clean reference recording. Supports comparison and reranking of audio-separation outputs.",
+          "group": "Voice and audio",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/sam-audio",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2025-12-16",
+          "releaseSourceUrl": "https://ai.meta.com/blog/sam-audio/",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "perception-encoder",
+          "name": "Perception Encoder",
+          "purpose": "Image and video encoders for retrieval, classification and spatial analysis. Groups the core, language-aligned and spatial checkpoint families and their model sizes.",
+          "group": "Vision and perception",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/perception_models",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2025-04-17",
+          "releaseSourceUrl": "https://raw.githubusercontent.com/facebookresearch/perception_models/main/README.md",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "perception-language-model",
+          "name": "Perception Language Model",
+          "purpose": "Vision-language family for describing and answering questions about images and video. Uses Perception Encoder features to support visual understanding with text outputs.",
+          "group": "Vision and perception",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/perception_models",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2025-04-17",
+          "releaseSourceUrl": "https://raw.githubusercontent.com/facebookresearch/perception_models/main/README.md",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "perception-encoder-av",
+          "name": "Perception Encoder Audio-Visual",
+          "purpose": "Encodes synchronized sound and video into aligned representations. Supports audiovisual retrieval and precise matching between visible events and sounds.",
+          "group": "Vision and perception",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/perception_models",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2025-12-16",
+          "releaseSourceUrl": "https://raw.githubusercontent.com/facebookresearch/perception_models/main/README.md",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "perception-encoder-a-frame",
+          "name": "Perception Encoder Audio-Frame",
+          "purpose": "Audio encoder producing representations at individual time steps. Supports fine-grained sound understanding and audio-separation research.",
+          "group": "Vision and perception",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/perception_models",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2025-12-16",
+          "releaseSourceUrl": "https://raw.githubusercontent.com/facebookresearch/perception_models/main/README.md",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "mms",
+          "name": "Massively Multilingual Speech (MMS)",
+          "purpose": "Downloadable speech recognition, speech synthesis and language-identification models. Covers more than 1,100 spoken languages, with language-specific checkpoints grouped here.",
+          "group": "Voice and audio",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/fairseq/tree/main/examples/mms",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2023-05-22",
+          "releaseSourceUrl": "https://ai.meta.com/blog/multilingual-model-speech-recognition/",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "nllb-200",
+          "name": "NLLB-200",
+          "purpose": "Multilingual text translation across 200 languages, including many low-resource languages. Groups the original and distilled downloadable sizes for local translation and research.",
+          "group": "Open weights",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/fairseq/tree/nllb",
+          "checkedAt": "2026-12-14",
+          "releaseNote": "The official repository confirms original and distilled NLLB-200 weights remain available; the exact original public release date was not established from the checked sources."
+        },
+        {
+          "id": "sonar",
+          "name": "SONAR",
+          "purpose": "Speech and text encoders mapping sentences into a shared multilingual embedding space. Supports semantic retrieval across modalities and includes decoding models for translation.",
+          "group": "Search and retrieval",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/SONAR",
+          "checkedAt": "2026-12-14",
+          "releaseNote": "The official repository confirms downloadable speech and text models; the exact original release date remains unverified."
+        },
+        {
+          "id": "mutox",
+          "name": "MuTox",
+          "purpose": "Multilingual toxicity classifier for speech and text using SONAR representations. Supports screening audio directly without relying solely on a separately produced transcript.",
+          "group": "Moderation",
+          "status": "open-weights",
+          "sourceUrl": "https://raw.githubusercontent.com/facebookresearch/seamless_communication/main/src/seamless_communication/cli/toxicity/mutox/README.md",
+          "checkedAt": "2026-12-14",
+          "releaseNote": "The current official documentation confirms model access; its exact original public release date was not established."
+        },
+        {
+          "id": "omnilingual-asr",
+          "name": "Omnilingual ASR",
+          "purpose": "Original downloadable speech-recognition family covering more than 1,600 languages. Groups pretrained speech encoders and CTC/LLM recognition variants across model sizes.",
+          "group": "Voice and audio",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/omnilingual-asr",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2025-11-10",
+          "releaseSourceUrl": "https://ai.meta.com/blog/omnilingual-asr-advancing-automatic-speech-recognition/",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "omnilingual-asr-v2",
+          "name": "Omnilingual ASR v2",
+          "purpose": "Updated speech-recognition checkpoints, including an Unlimited variant for extended recordings. Original and v2 checkpoints remain separately downloadable.",
+          "group": "Voice and audio",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/omnilingual-asr",
+          "checkedAt": "2026-12-14",
+          "releaseNote": "The official repository identifies a December 2025 model release but does not specify the day; an exact release date remains unverified."
+        },
+        {
+          "id": "dinov2",
+          "name": "DINOv2",
+          "purpose": "Downloadable visual encoders producing image features for classification, retrieval and dense prediction. Groups backbone sizes and register variants for self-hosted vision applications.",
+          "group": "Vision and perception",
+          "status": "open-weights",
+          "sourceUrl": "https://github.com/facebookresearch/dinov2",
+          "checkedAt": "2026-12-14",
+          "releaseNote": "The official repository confirms current access to DINOv2 checkpoints; the exact original weights-release date was not established in this review."
+        },
+        {
+          "id": "dinov3",
+          "name": "DINOv3",
+          "purpose": "Visual encoders trained on web or satellite imagery, with sizes suited to large servers or constrained devices. Produces features for image retrieval, segmentation, depth estimation and tracking.",
+          "group": "Vision and perception",
+          "status": "open-weights",
+          "sourceUrl": "https://raw.githubusercontent.com/facebookresearch/dinov3/main/README.md",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2025-08-14",
+          "releaseSourceUrl": "https://ai.meta.com/blog/dinov3-self-supervised-vision-model/",
+          "releaseKind": "Open weights"
+        },
+        {
+          "id": "v-jepa-2",
+          "name": "V-JEPA 2",
+          "purpose": "Video encoder learning representations for motion understanding, action anticipation and prediction. Downloadable size variants support research on visual world models.",
+          "group": "Vision and perception",
+          "status": "open-weights",
+          "sourceUrl": "https://raw.githubusercontent.com/facebookresearch/vjepa2/main/README.md",
+          "checkedAt": "2026-12-14",
+          "releaseNote": "Meta's announcement is dated June 11, 2025, while the repository labels June 25 as the release. The exact original weights-release date remains unresolved."
+        },
+        {
+          "id": "v-jepa-2-ac",
+          "name": "V-JEPA 2-AC",
+          "purpose": "Action-conditioned world model adapted from V-JEPA 2 for robot planning. Predicts the effects of candidate actions using learned visual representations.",
+          "group": "Robotics",
+          "status": "open-weights",
+          "sourceUrl": "https://raw.githubusercontent.com/facebookresearch/vjepa2/main/README.md",
+          "checkedAt": "2026-12-14",
+          "releaseNote": "The current official repository confirms a downloadable action-conditioned checkpoint; the exact original weights-release date remains unverified."
+        },
+        {
+          "id": "v-jepa-2-1",
+          "name": "V-JEPA 2.1",
+          "purpose": "Updated video-encoder family emphasizing dense features that remain consistent over time. Downloadable model sizes support motion understanding and spatial analysis.",
+          "group": "Vision and perception",
+          "status": "open-weights",
+          "sourceUrl": "https://raw.githubusercontent.com/facebookresearch/vjepa2/main/README.md",
+          "checkedAt": "2026-12-14",
+          "releasedAt": "2026-03-16",
+          "releaseSourceUrl": "https://raw.githubusercontent.com/facebookresearch/vjepa2/main/README.md",
+          "releaseKind": "Open weights"
         }
       ]
     },
@@ -2956,7 +3542,7 @@
       "name": "xAI",
       "family": "Grok",
       "catalogUrl": "https://docs.x.ai/developers/models",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-14",
       "note": "Grok API models across reasoning, media, and speech. Retired endpoints that redirect to newer models are excluded.",
       "featured": {
         "capable": "grok-4-7",
@@ -2970,7 +3556,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://docs.x.ai/developers/models/grok-4.7",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-21",
           "releaseSourceUrl": "https://docs.x.ai/developers/release-notes",
           "releaseKind": "API release"
@@ -2982,7 +3568,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://docs.x.ai/developers/models/grok-4.6",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-08-12",
           "releaseSourceUrl": "https://docs.x.ai/developers/release-notes",
           "releaseKind": "API release"
@@ -2994,7 +3580,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://docs.x.ai/developers/models/grok-4.5",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-07-08",
           "releaseSourceUrl": "https://docs.x.ai/developers/release-notes",
           "releaseKind": "API release"
@@ -3006,7 +3592,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://docs.x.ai/developers/models/grok-4.3",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releaseNote": "Exact launch date not yet verified against a primary release reference."
         },
         {
@@ -3016,7 +3602,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://docs.x.ai/developers/models/grok-4.20-reasoning",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-03-10",
           "releaseSourceUrl": "https://docs.x.ai/developers/release-notes",
           "releaseKind": "API release"
@@ -3028,7 +3614,7 @@
           "group": "Reasoning & productivity",
           "status": "available",
           "sourceUrl": "https://docs.x.ai/developers/models/grok-4.20-beta-0309-non-reasoning",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-03-10",
           "releaseSourceUrl": "https://docs.x.ai/developers/release-notes",
           "releaseKind": "API release"
@@ -3040,7 +3626,7 @@
           "group": "Reasoning & productivity",
           "status": "preview",
           "sourceUrl": "https://docs.x.ai/developers/models/grok-4.20-multi-agent-0309",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-03-10",
           "releaseSourceUrl": "https://docs.x.ai/developers/release-notes",
           "releaseKind": "API release"
@@ -3052,7 +3638,7 @@
           "group": "Images and video",
           "status": "available",
           "sourceUrl": "https://docs.x.ai/developers/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releaseNote": "Exact launch date not yet verified against a primary release reference."
         },
         {
@@ -3062,7 +3648,7 @@
           "group": "Images and video",
           "status": "available",
           "sourceUrl": "https://docs.x.ai/developers/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-01-28",
           "releaseSourceUrl": "https://docs.x.ai/developers/release-notes",
           "releaseKind": "API release"
@@ -3074,7 +3660,7 @@
           "group": "Images and video",
           "status": "retired",
           "sourceUrl": "https://docs.x.ai/developers/migration/imagine-image-quality-nov-2",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "retirementAt": "2026-11-02",
           "releaseNote": "Exact launch date not yet verified against a primary release reference."
         },
@@ -3085,7 +3671,7 @@
           "group": "Images and video",
           "status": "available",
           "sourceUrl": "https://docs.x.ai/developers/models",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releaseNote": "Exact launch date not yet verified against a primary release reference."
         },
         {
@@ -3095,7 +3681,7 @@
           "group": "Voice and audio",
           "status": "retiring",
           "sourceUrl": "https://docs.x.ai/developers/release-notes",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-07-29",
           "releaseSourceUrl": "https://docs.x.ai/developers/release-notes",
           "releaseKind": "API release"
@@ -3107,7 +3693,7 @@
           "group": "Voice and audio",
           "status": "available",
           "sourceUrl": "https://docs.x.ai/developers/release-notes",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-09-17",
           "releaseSourceUrl": "https://docs.x.ai/developers/release-notes",
           "releaseKind": "API release"
@@ -3119,7 +3705,7 @@
           "group": "Voice and audio",
           "status": "retired",
           "sourceUrl": "https://docs.x.ai/developers/release-notes",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-04-15",
           "releaseSourceUrl": "https://docs.x.ai/developers/release-notes",
           "releaseKind": "API release",
@@ -3132,7 +3718,7 @@
           "group": "Voice and audio",
           "status": "available",
           "sourceUrl": "https://docs.x.ai/developers/model-capabilities/audio/speech-to-speech",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-10-14",
           "releaseSourceUrl": "https://docs.x.ai/developers/release-notes",
           "releaseKind": "API release"
@@ -3144,7 +3730,7 @@
           "group": "Reasoning & productivity",
           "status": "retired",
           "sourceUrl": "https://docs.x.ai/developers/release-notes",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releasedAt": "2026-05-19",
           "releaseSourceUrl": "https://docs.x.ai/developers/release-notes",
           "releaseKind": "Early access",
@@ -3157,7 +3743,7 @@
           "group": "Images and video",
           "status": "available",
           "sourceUrl": "https://docs.x.ai/developers/model-capabilities/video/overview",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releaseNote": "Confirmed in the official video guide, updated October 8, 2026; that update date is not a verified launch date."
         },
         {
@@ -3167,7 +3753,7 @@
           "group": "Images and video",
           "status": "available",
           "sourceUrl": "https://docs.x.ai/developers/model-capabilities/video/overview",
-          "checkedAt": "2026-12-07",
+          "checkedAt": "2026-12-14",
           "releaseNote": "The official catalog confirms availability; an exact launch date was not established."
         }
       ]
@@ -3283,6 +3869,17 @@
         "xai"
       ],
       "summary": "Rechecked all five providers. Added four new Google releases: Gemini 4 Live, Live Translate, CellGemma and MedGemma 2. Added eight earlier offerings to correct coverage: Bedrock-hosted Opus 4.1 and seven Google health-model families. Retired GPT Image 1 mini/1.5 and the original Gemini 2.5 Pro/Flash and Omni 1.1 versions. Recorded Argon’s December 15 redirect and GPT-Live-1/GPT-Realtime-2’s June 1, 2027 shutdowns. Clarified Claude API versus Bedrock retirement dates and GPT-5.6’s product-specific plans. Featured pairs are unchanged. Four OpenAI audio availability conflicts remain explicit; Meta and xAI lineups are unchanged."
+    },
+    {
+      "date": "2026-12-14",
+      "companyIds": [
+        "openai",
+        "xai",
+        "anthropic",
+        "google",
+        "meta"
+      ],
+      "summary": "Rechecked all five providers. Added five recent releases: GPT-6.3 Astra, Gemini Nano Banana 3, Transcribe 1, Transcribe Live 1 and Muse Ember 1.1; OpenAI’s capable and Meta’s practical selections change. Retired six OpenAI models on their confirmed December 11 shutdowns. Restored three Google models still offered through Cloud, clarified platform-specific access and added Lyria RealTime’s December 15 shutdown. Filled 46 older catalog omissions across Google and Meta; these are historical coverage corrections, not new weekly launches. Earlier versions, restricted downloads and unresolved release dates remain explicit. Four OpenAI audio availability conflicts remain unresolved; Anthropic and xAI lineups are unchanged."
     }
   ]
 }
